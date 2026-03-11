@@ -1,0 +1,95 @@
+skill,category
+Python,Programming
+Java,Programming
+JavaScript,Programming
+TypeScript,Programming
+C++,Programming
+C#,Programming
+Go,Programming
+Rust,Programming
+Ruby,Programming
+PHP,Programming
+Swift,Programming
+Kotlin,Programming
+R,Programming
+Scala,Programming
+MATLAB,Programming
+Bash,Programming
+Shell Scripting,Programming
+Machine Learning,AI/ML
+Deep Learning,AI/ML
+Neural Networks,AI/ML
+Natural Language Processing,AI/ML
+Computer Vision,AI/ML
+Reinforcement Learning,AI/ML
+TensorFlow,AI/ML
+PyTorch,AI/ML
+Keras,AI/ML
+Scikit-learn,AI/ML
+XGBoost,AI/ML
+LightGBM,AI/ML
+OpenCV,AI/ML
+Hugging Face,AI/ML
+BERT,AI/ML
+GPT,AI/ML
+LLM,AI/ML
+Transformers,AI/ML
+Data Analysis,Data
+Data Science,Data
+Data Engineering,Data
+Data Visualization,Data
+Statistical Analysis,Data
+Pandas,Data
+NumPy,Data
+Matplotlib,Data
+Seaborn,Data
+Plotly,Data
+Power BI,Data
+Tableau,Data
+Excel,Data
+SQL,Data
+NoSQL,Data
+MySQL,Data
+PostgreSQL,Data
+MongoDB,Data
+Redis,Data
+Elasticsearch,Data
+Cassandra,Data
+AWS,Cloud
+Azure,Cloud
+Google Cloud,Cloud
+GCP,Cloud
+Docker,Cloud
+Kubernetes,Cloud
+Terraform,Cloud
+Ansible,Cloud
+CI/CD,Cloud
+DevOps,Cloud
+MLOps,Cloud
+Jenkins,Cloud
+GitHub Actions,Cloud
+React,Web
+Angular,Web
+Vue.js,Web
+Node.js,Web
+Django,Web
+Flask,Web
+FastAPI,Web
+Spring Boot,Web
+REST API,Web
+GraphQL,Web
+HTML,Web
+CSS,Web
+Agile,Soft Skills
+Scrum,Soft Skills
+Project Management,Soft Skills
+Communication,Soft Skills
+Leadership,Soft Skills
+Problem Solving,Soft Skills
+Team Collaboration,Soft Skills
+Git,Tools
+GitHub,Tools
+Linux,Tools
+Jira,Tools
+Confluence,Tools
+Figma,Tools
